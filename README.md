@@ -4,7 +4,7 @@
 
 <table>
   <tr>
-    <td><img width="150" height="200" alt="Untitled443_20261126191006" src="https://github.com/user-attachments/assets/76adda7a-1a7c-4751-85f8-023e5f5a0e82" /></td>
+    <td><img width="150" height="200" alt="ic @NAKko795/x" src="https://github.com/user-attachments/assets/76adda7a-1a7c-4751-85f8-023e5f5a0e82" /></td>
     <td style="vertical-align: top;"> (▀U ▀-͠) 　. ۫ · <br>
       𝗋𝗈𝗐𝖺𝗇 𝗁𝖾/𝗁𝗂𝗆 <br>
       ⌖  　𝖿𝗈𝗅𝗅𝗈𝗐 𝗆𝗒
