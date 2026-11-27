@@ -9,7 +9,8 @@
       𝗋𝗈𝗐𝖺𝗇 𝗁𝖾/𝗁𝗂𝗆 <br>
       ⌖  　𝖿𝗈𝗅𝗅𝗈𝗐 𝗆𝗒
       <br> 𝗆𝖺𝗂𝗇 ⌐╦╦═─<br>
-      <a href="https://github.com/Appendice11">@𝖠𝗉𝗉𝖾𝗇𝖽𝗂𝖼𝖾11</td>
+      <a href="https://github.com/Appendice11">@𝖠𝗉𝗉𝖾𝗇𝖽𝗂𝖼𝖾11</a><br>
+      <sub>𝗂𝖼 NAKko795 　🕸<sub></td>
   </tr>
 </table>
         
